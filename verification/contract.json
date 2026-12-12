@@ -1,0 +1,8 @@
+{
+  "scope": "RFC 8439 ChaCha20-Poly1305，32 字节密钥、12 字节 nonce，附加数据和 16 字节标签。调用方须保证同密钥下 nonce 唯一。未做侧信道审计，仅供实验。",
+  "domain": "cryptography 51.0.1 固定向量及 19 字节密文和标签的所有单比特翻转。",
+  "mutant": [
+    "    if diff != 0 { return false; }",
+    "    if diff == 255 { return false; }"
+  ]
+}
